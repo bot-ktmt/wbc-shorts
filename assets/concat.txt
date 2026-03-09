@@ -1,0 +1,6 @@
+file 'intro.mp4'
+file 'game.mp4'
+file 'yoshida.mp4'
+file 'emperor.mp4'
+file 'result.mp4'
+file 'ending.mp4'
